@@ -1,0 +1,43 @@
+# DForensics Tool v3 - Requirements
+# Production-grade Disk Forensics Analysis System
+# 
+# INSTALLATION:
+# pip install -r requirements.txt
+#
+# SYSTEM DEPENDENCIES (macOS):
+# brew install sleuthkit libewf ssdeep yara
+#
+# SYSTEM DEPENDENCIES (Ubuntu/Debian):
+# sudo apt-get install sleuthkit libewf-dev ssdeep yara libyara-dev
+#
+# SYSTEM DEPENDENCIES (Windows):
+# Install The Sleuth Kit from https://www.sleuthkit.org/sleuthkit/download.php
+
+# GUI Framework
+PySide6
+
+# Forensic Analysis - The Sleuth Kit Python bindings
+pytsk3
+libewf-python
+
+# File Analysis & Hashing
+python-magic
+Pillow
+
+# Report Generation
+reportlab
+Jinja2
+
+# Data Processing
+pandas
+python-dateutil
+
+# Utilities
+tqdm
+psutil
+
+# Timezone support
+tzdata
+
+# Windows-specific (optional - uncomment on Windows)
+# pywin32
